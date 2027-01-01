@@ -8,3 +8,4 @@ To stay motivated, Piseth opens his simple focus app, inspired by his beloved do
 
 **During the Session:** Once the timer starts, the dog curls up close and falls peacefully asleep beside Piseth, keeping him quiet company. Seeing his dog resting there peacefully gives Piseth a warm sense of comfort and a gentle reminder not to disturb the quiet space by giving up.
 
+**After a Completed Session:** When the timer finishes successfully, the dog wakes up happily, stretches, and celebrates with Piseth—bringing him a special little reward or a comforting, cheerful reaction before they take a break together.
