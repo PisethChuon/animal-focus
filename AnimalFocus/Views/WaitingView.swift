@@ -21,6 +21,7 @@ struct WaitingView: View {
             
         }
         .padding()
+        .appScreen()
     }
 }
 
