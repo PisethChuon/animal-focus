@@ -1,10 +1,3 @@
-//
-//  ContentView.swift
-//  AnimalFocus
-//
-//  Created by chuonpiseth on 1/1/27.
-//
-
 import SwiftUI
 
 struct ContentView: View {
